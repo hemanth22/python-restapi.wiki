@@ -1,0 +1,1 @@
+FastAPI to generate API page for xml rest api call
