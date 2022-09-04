@@ -17,3 +17,10 @@
 
 ![image](https://user-images.githubusercontent.com/17798446/188324303-403f94cd-6452-49ff-b432-ed66c609d991.png)
 
+## Multiplication in xml rest API
+
+![image](https://user-images.githubusercontent.com/17798446/188324349-3d1a0f69-d3df-469c-aff4-857cdbd6dcc2.png)
+
+## Division in xml rest API
+
+![image](https://user-images.githubusercontent.com/17798446/188324389-b7524c70-17d0-4924-aea1-c4eb1c516c23.png)
