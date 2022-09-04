@@ -13,4 +13,7 @@
 
 ![image](https://user-images.githubusercontent.com/17798446/188324128-759ae6d7-cf48-473f-a46c-4bca2be80263.png)
 
+## Subtraction in xml rest API
+
+![image](https://user-images.githubusercontent.com/17798446/188324303-403f94cd-6452-49ff-b432-ed66c609d991.png)
 
