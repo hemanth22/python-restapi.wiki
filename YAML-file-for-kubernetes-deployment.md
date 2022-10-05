@@ -51,7 +51,7 @@ status:
   loadBalancer: {}
 ```
 
-# Command line:
+# Command line
 
 ```
 kubectl create deployment webserver --image=docker.io/bitroid/restapi:v1 --replicas=1 --port=8000 --dry-run=client -o yaml > webserver-deployment.yaml
