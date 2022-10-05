@@ -1,4 +1,4 @@
-# Deployment yaml
+# Deployment
 
 ```yaml
 apiVersion: apps/v1
