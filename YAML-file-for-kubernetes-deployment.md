@@ -1,4 +1,4 @@
-Deployment yaml
+# Deployment yaml
 
 ```yaml
 apiVersion: apps/v1
@@ -29,7 +29,7 @@ spec:
 status: {}
 ```
 
-Service 
+# Service 
 
 ```yaml
 apiVersion: v1
@@ -51,7 +51,7 @@ status:
   loadBalancer: {}
 ```
 
-__Command line:__
+# Command line:
 
 ```
 kubectl create deployment webserver --image=docker.io/bitroid/restapi:v1 --replicas=1 --port=8000 --dry-run=client -o yaml > webserver-deployment.yaml
