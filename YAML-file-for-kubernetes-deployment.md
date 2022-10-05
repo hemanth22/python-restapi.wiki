@@ -50,3 +50,13 @@ spec:
 status:
   loadBalancer: {}
 ```
+
+__Command line:__
+
+```
+kubectl create deployment webserver --image=docker.io/bitroid/restapi:v1 --replicas=1 --port=8000 --dry-run=client -o yaml > webserver-deployment.yaml
+```
+
+```
+kubectl expose deploy webserver --port=8000 --target-port=8000 --protocol=TCP --type='LoadBalancer' --dry-run=client -o yaml > webserver-deploy-svc.yaml
+```
