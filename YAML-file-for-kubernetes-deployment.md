@@ -1,0 +1,52 @@
+Deployment yaml
+
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: webserver
+  name: webserver
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: webserver
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: webserver
+    spec:
+      containers:
+      - image: docker.io/bitroid/restapi:v1
+        name: restapi
+        ports:
+        - containerPort: 8000
+        resources: {}
+status: {}
+```
+
+Service 
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: null
+  labels:
+    app: webserver
+  name: webserver
+spec:
+  ports:
+  - port: 8000
+    protocol: TCP
+    targetPort: 8000
+  selector:
+    app: webserver
+  type: LoadBalancer
+status:
+  loadBalancer: {}
+```
